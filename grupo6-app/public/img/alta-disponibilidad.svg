@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="warn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffb547"/>
+      <stop offset="100%" stop-color="#ffd28a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <g stroke="#00e0ff" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 60H400M0 120H400M0 180H400"/>
+    <path d="M80 0V240M160 0V240M240 0V240M320 0V240"/>
+  </g>
+  <!-- Server stack with redundancy arcs -->
+  <g transform="translate(125 50)">
+    <rect x="0" y="0" width="150" height="34" rx="3" fill="none" stroke="url(#warn)" stroke-width="2"/>
+    <circle cx="14" cy="17" r="4" fill="#ffb547"/>
+    <circle cx="28" cy="17" r="4" fill="#ffb547" fill-opacity="0.4"/>
+    <rect x="50" y="13" width="60" height="8" rx="2" fill="#ffb547" fill-opacity="0.3"/>
+
+    <rect x="0" y="46" width="150" height="34" rx="3" fill="none" stroke="url(#warn)" stroke-width="2"/>
+    <circle cx="14" cy="63" r="4" fill="#ffb547"/>
+    <circle cx="28" cy="63" r="4" fill="#ffb547"/>
+    <rect x="50" y="59" width="60" height="8" rx="2" fill="#ffb547" fill-opacity="0.3"/>
+
+    <rect x="0" y="92" width="150" height="34" rx="3" fill="none" stroke="url(#warn)" stroke-width="2"/>
+    <circle cx="14" cy="109" r="4" fill="#ffb547"/>
+    <circle cx="28" cy="109" r="4" fill="#ffb547" fill-opacity="0.4"/>
+    <rect x="50" y="105" width="60" height="8" rx="2" fill="#ffb547" fill-opacity="0.3"/>
+
+    <!-- failover arrows -->
+    <path d="M150 17 L165 17 L165 63 L150 63" stroke="#ffb547" stroke-width="1.5" fill="none" stroke-dasharray="2 3"/>
+    <path d="M150 63 L165 63 L165 109 L150 109" stroke="#ffb547" stroke-width="1.5" fill="none" stroke-dasharray="2 3"/>
+  </g>
+  <text x="200" y="210" text-anchor="middle" font-size="18" font-weight="600" fill="#e6f7ff" letter-spacing="0.05em">99,999% UPTIME</text>
+  <text x="200" y="228" text-anchor="middle" font-size="10" font-weight="400" fill="#7d92b5" letter-spacing="0.18em" font-family="monospace">REDUNDANCY · CLUSTER · FAILOVER</text>
+</svg>

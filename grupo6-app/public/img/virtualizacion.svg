@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="100%" stop-color="#7ff8c0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg)"/>
+  <g stroke="#00e0ff" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 60H400M0 120H400M0 180H400"/>
+    <path d="M80 0V240M160 0V240M240 0V240M320 0V240"/>
+  </g>
+  <!-- stacks of boxes representing hypervisor -->
+  <g transform="translate(120 50)" fill="none" stroke="url(#green)" stroke-width="2">
+    <rect x="0" y="0" width="160" height="30" rx="2"/>
+    <rect x="0" y="40" width="160" height="30" rx="2"/>
+    <rect x="0" y="80" width="160" height="30" rx="2"/>
+    <!-- virtual instances -->
+    <rect x="14" y="14" width="34" height="14" fill="#00ff9d" fill-opacity="0.4"/>
+    <rect x="58" y="14" width="34" height="14" fill="#00ff9d" fill-opacity="0.25"/>
+    <rect x="102" y="14" width="34" height="14" fill="#00ff9d" fill-opacity="0.4"/>
+
+    <rect x="14" y="54" width="34" height="14" fill="#00ff9d" fill-opacity="0.25"/>
+    <rect x="58" y="54" width="34" height="14" fill="#00ff9d" fill-opacity="0.4"/>
+    <rect x="102" y="54" width="34" height="14" fill="#00ff9d" fill-opacity="0.25"/>
+
+    <rect x="14" y="94" width="34" height="14" fill="#00ff9d" fill-opacity="0.4"/>
+    <rect x="58" y="94" width="34" height="14" fill="#00ff9d" fill-opacity="0.4"/>
+    <rect x="102" y="94" width="34" height="14" fill="#00ff9d" fill-opacity="0.25"/>
+  </g>
+  <text x="200" y="210" text-anchor="middle" font-size="18" font-weight="600" fill="#e6f7ff" letter-spacing="0.05em">VIRTUALIZACIÓN</text>
+  <text x="200" y="228" text-anchor="middle" font-size="10" font-weight="400" fill="#7d92b5" letter-spacing="0.18em" font-family="monospace">KVM · HYPERVISOR · MÚLTIPLES NOS</text>
+</svg>

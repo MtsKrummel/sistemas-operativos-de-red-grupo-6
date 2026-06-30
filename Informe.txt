@@ -1,0 +1,924 @@
+ 
+BORRADOR DE SISTEMAS OPERATIVOS DE RED 
+(Este documento debe ser rellenado por cada participante) 
+ 
+INTEGRANTES: 
+ 
+Pantano Cordoba Juan Manuel 
+Lezcano Valentino 
+Navarro  Yapur Gonzalo  
+de Figueroa Oriana 
+Krummel Matias 
+ 
+1.​ Introducción 
+Problemas con los primeros sistemas operativos 
+Los primeros sistemas operativos estaban diseñados para funcionar en una única computadora y 
+presentaban diversas limitaciones: 
+●​
+No permitían compartir recursos entre equipos. 
+●​
+La comunicación entre computadoras era limitada o inexistente. 
+●​
+La administración de usuarios era local. 
+●​
+La seguridad era básica y poco eficiente. 
+●​
+El crecimiento de las redes hacía difícil gestionar múltiples equipos de forma 
+independiente. 
+Estas limitaciones impulsaron el desarrollo de sistemas operativos capaces de administrar 
+entornos de red. 
+ ¿Qué es un sistema operativo de red? 
+Un sistema operativo de red (NOS, por sus siglas en inglés: Network Operating System) es un 
+software que administra los recursos y servicios de una red informática. Su función principal es 
+permitir la comunicación entre dispositivos y facilitar el acceso compartido a recursos como 
+ 
+ 
+archivos, impresoras, bases de datos y aplicaciones. 
+Algunos ejemplos son: 
+●​
+Windows Server 
+●​
+Ubuntu Server 
+●​
+Red Hat Enterprise Linux 
+Objetivos principales 
+Los principales objetivos de un sistema operativo de red son: 
+●​
+Compartir recursos entre los usuarios de la red. 
+●​
+Administrar usuarios y permisos de acceso. 
+●​
+Garantizar la seguridad de la información. 
+●​
+Facilitar la comunicación entre dispositivos. 
+●​
+Centralizar la administración de la red. 
+●​
+Mejorar la disponibilidad y confiabilidad de los servicios. 
+●​
+Optimizar el uso de los recursos informáticos. 
+ Diferencia con un sistema operativo tradicional 
+ 
+Importancia en la actualidad 
+Actualmente los sistemas operativos de red son esenciales debido al crecimiento de Internet, la 
+computación en la nube y las organizaciones conectadas. Permiten: 
+●​
+Compartir información de manera rápida y segura. 
+●​
+Administrar grandes cantidades de usuarios y dispositivos. 
+●​
+Mantener servicios web, correo electrónico y bases de datos. 
+●​
+Facilitar el trabajo colaborativo. 
+●​
+Garantizar la continuidad de los servicios empresariales. 
+1   
+ 
+Sin los sistemas operativos de red, sería muy difícil gestionar la infraestructura tecnológica que 
+utilizan empresas, universidades, organismos gubernamentales y servicios en línea en la 
+actualidad. 
+ 
+2.​ Componentes de una Red 
+Componentes de una Red 
+Una red de computadoras está formada por un conjunto de dispositivos, equipos y medios 
+de comunicación que permiten el intercambio de información y el acceso compartido a 
+recursos. Estos componentes trabajan de manera coordinada para que los usuarios puedan 
+comunicarse, compartir archivos, utilizar impresoras, acceder a Internet y ejecutar 
+aplicaciones en distintos equipos. Entre los principales componentes de una red se 
+encuentran los servidores, los clientes, los switches, los routers, los medios de transmisión 
+y las tarjetas de red. Cada uno cumple una función específica y resulta indispensable para 
+el correcto funcionamiento de la red. 
+SERVIDORES 
+Los servidores son computadoras o sistemas especializados que proporcionan servicios, 
+recursos o información a otros dispositivos conectados a la red. Generalmente poseen una 
+mayor capacidad de procesamiento, almacenamiento y memoria que los equipos 
+convencionales, ya que deben atender múltiples solicitudes simultáneamente. 
+Existen diferentes tipos de servidores según el servicio que ofrecen. Por ejemplo, los 
+servidores de archivos almacenan y gestionan documentos compartidos; los servidores web 
+alojan páginas de Internet; los servidores de correo administran el envío y recepción de 
+mensajes electrónicos; y los servidores de bases de datos almacenan grandes volúmenes de 
+información organizada.En una red, los servidores desempeñan un papel fundamental 
+porque centralizan la información y facilitan la administración de los recursos. 
+Switches 
+Un switch es un dispositivo que conecta varios equipos dentro de una red local (LAN). Su 
+función es recibir los datos enviados por un dispositivo y dirigirlos únicamente al 
+destinatario correspondiente. Esto mejora la eficiencia de la red y reduce el tráfico 
+innecesario, ya que no envía la información a todos los equipos conectados. 
+Routers 
+Un router es un dispositivo encargado de conectar diferentes redes entre sí y determinar la 
+mejor ruta para que los datos lleguen a su destino. Es el elemento que permite, por 
+ejemplo, que una red doméstica o empresarial se conecte a Internet. Los routers trabajan 
+2   
+ 
+utilizando direcciones IP para encaminar la información. 
+Medios de transmisión 
+Los medios de transmisión son los canales físicos o inalámbricos a través de los cuales se 
+transportan los datos entre los dispositivos de una red. Constituyen el soporte por el que 
+viajan las señales de comunicación. 
+Los medios guiados utilizan un soporte físico para transmitir la información. Entre ellos se 
+encuentran: 
+●​
+Cable de par trenzado: ampliamente utilizado en redes Ethernet por su bajo costo 
+y facilidad de instalación. 
+●​
+Cable coaxial: utilizado históricamente en redes y actualmente en sistemas de 
+televisión y comunicaciones específicas. 
+●​
+Fibra óptica: transmite datos mediante pulsos de luz, ofreciendo altas velocidades 
+y gran resistencia a las interferencias. 
+Tarjetas de red 
+La tarjeta de red o NIC (Network Interface Card) es el componente que permite a un 
+dispositivo conectarse a una red. Se encarga de enviar y recibir datos a través del medio de 
+transmisión. Cada tarjeta de red posee una dirección física única denominada dirección 
+MAC (Media Access Control), que identifica de manera exclusiva al dispositivo dentro de 
+una red local. Esta dirección es utilizada por los switches para dirigir correctamente la 
+información.  
+3.​ Organización Arquitectónica 
+Los sistemas operativos de red pueden organizarse según el modelo de comunicación que 
+utilizan para gestionar los recursos y la interacción entre los dispositivos conectados. Los dos 
+modelos principales son el Cliente-Servidor y el Peer-to-Peer (P2P). 
+Modelo Cliente-Servidor 
+En este modelo existe una clara distinción de roles: uno o más servidores centralizados ofrecen 
+recursos y servicios a los demás dispositivos de la red, denominados clientes. El servidor 
+gestiona de forma centralizada la autenticación, los permisos, el almacenamiento y la seguridad, 
+mientras que los clientes realizan solicitudes y consumen los servicios ofrecidos. 
+Características: 
+●​ El servidor es un equipo dedicado con mayor capacidad de procesamiento y 
+almacenamiento. 
+●​ Los clientes dependen del servidor para acceder a recursos compartidos. 
+●​ La administración de usuarios y permisos se realiza de forma centralizada. 
+3   
+ 
+●​ Es altamente escalable: permite incorporar nuevos clientes sin afectar significativamente 
+el rendimiento. 
+●​ Ejemplos: Windows Server, Ubuntu Server, CentOS, Red Hat Enterprise Linux. 
+Ventajas: 
+●​ La seguridad se gestiona de manera centralizada y eficiente. 
+●​ El respaldo y la recuperación de datos son más sencillos de implementar. 
+●​ Ofrece mejor rendimiento ante una gran cantidad de usuarios simultáneos. 
+●​ Facilita la administración de toda la red desde un único punto de control. 
+●​ Es la solución más adecuada para entornos grandes como empresas, universidades y 
+bancos. 
+Desventajas: 
+●​ Requiere hardware especializado y licencias de software, lo que implica un costo 
+elevado. 
+●​ Si el servidor principal falla, toda la red puede verse afectada. 
+●​ Demanda personal técnico capacitado para su configuración y mantenimiento. 
+●​ La instalación y puesta en marcha son más complejas que en otros modelos. 
+Modelo Peer-to-Peer (P2P) 
+En el modelo Peer-to-Peer no existe un servidor central. Cada dispositivo de la red actúa 
+simultáneamente como cliente y como servidor, compartiendo sus propios recursos directamente 
+con los demás equipos. Todos los nodos tienen igual jerarquía dentro de la red. 
+Características: 
+●​ No existe un servidor dedicado: todos los equipos tienen el mismo nivel jerárquico. 
+●​ Cada nodo administra sus propios recursos y define sus propios permisos de acceso. 
+●​ La comunicación y el intercambio de recursos se realizan de forma directa entre 
+dispositivos. 
+●​ Se utiliza en redes domésticas, pequeñas oficinas y aplicaciones como BitTorrent. 
+Ventajas: 
+●​ El costo de implementación es muy bajo, ya que no requiere servidor dedicado ni 
+licencias costosas. 
+●​ La configuración es simple y no requiere conocimientos técnicos avanzados. 
+●​ Si un nodo deja de funcionar, los demás continúan operando sin interrupciones. 
+●​ Es ideal para redes pequeñas con pocos usuarios. 
+Desventajas: 
+●​ La seguridad es difícil de gestionar de forma uniforme, ya que cada equipo define sus 
+propias reglas. 
+4   
+ 
+●​ El rendimiento se degrada a medida que aumenta la cantidad de nodos. 
+●​ No escala bien para entornos con muchos usuarios o alto volumen de datos. 
+●​ La ausencia de administración centralizada dificulta el mantenimiento y el control. 
+ 
+ 
+4.​ Sistemas Operativos usados 
+Existen distintos sistemas operativos diseñados o adaptados para funcionar en entornos de red. 
+Entre los más utilizados a nivel mundial se encuentran Windows Server, Linux y UNIX, cada 
+uno con características particulares que los hacen adecuados para diferentes contextos. 
+Windows Server 
+Windows Server es el sistema operativo de red desarrollado por Microsoft. Es ampliamente 
+utilizado en entornos corporativos gracias a su interfaz gráfica intuitiva y su integración con el 
+ecosistema Microsoft. Su herramienta más destacada es Active Directory, que permite gestionar 
+usuarios, equipos, políticas de seguridad y permisos de acceso de forma centralizada. Sus 
+versiones más recientes, Windows Server 2019 y 2022, incorporan mejoras en seguridad, 
+virtualización e integración con la nube a través de Microsoft Azure. 
+Linux 
+Linux es un sistema operativo de código abierto basado en el núcleo creado por Linus Torvalds 
+en 1991. En el ámbito de los servidores es uno de los más utilizados del mundo, siendo la base 
+de la mayoría de los servidores web, sistemas en la nube y supercomputadoras. Entre sus 
+distribuciones orientadas a servidores destacan Ubuntu Server, CentOS, Debian y Red Hat 
+Enterprise Linux. Su popularidad se debe a su estabilidad, seguridad, alto rendimiento y la 
+posibilidad de personalización sin costos de licencia. 
+UNIX 
+UNIX es uno de los sistemas operativos más antiguos e influyentes de la historia informática, 
+desarrollado en los laboratorios Bell de AT&T a finales de la década de 1960. Es reconocido por 
+su estabilidad, robustez y su arquitectura multiusuario y multitarea. Actualmente, sistemas como 
+Solaris (Oracle), AIX (IBM) y HP-UX son variantes comerciales de UNIX utilizadas en grandes 
+5   
+ 
+organizaciones que requieren alta disponibilidad. Linux, a su vez, está fuertemente inspirado en 
+la filosofía y diseño de UNIX. 
+Comparación entre sistemas 
+Cara
+cterís
+tica 
+Windo
+ws 
+Server 
+Linux 
+UNIX 
+Costo De pago 
+(licencia
+s) 
+Gratuito 
+(mayoría
+) 
+De 
+pago 
+(versiones 
+comerciale
+s) 
+Interf
+az 
+Gráfica 
+y 
+línea 
+de 
+comand
+os 
+Principal
+mente 
+línea de 
+comando
+s 
+Línea 
+de 
+comandos 
+Segur
+idad 
+Alta 
+Muy alta 
+Muy alta 
+Estab
+ilidad 
+Alta 
+Muy alta 
+Muy alta 
+Facili
+dad 
+de 
+uso 
+Alta 
+Media 
+Baja 
+Uso 
+típico 
+Empresa
+s, 
+entornos 
+corporat
+ivos 
+Servidore
+s 
+web, 
+nube, 
+desarroll
+o 
+Grandes 
+organizaci
+ones, 
+sistemas 
+críticos 
+6   
+ 
+ 
+ 
+Funciones del Sistema Operativo de Red 
+Los NOS constituyen la capa de control fundamental para coordinar, administrar y asegurar la 
+comunicación entre los hosts en una red centralizada. A diferencia de los sistemas operativos de 
+propósito general orientados al usuario final, un NOS está diseñado específicamente para ofrecer 
+servicios centralizados, garantizar la concurrencia masiva en el acceso a recursos compartidos y 
+mantener una estricta política de seguridad perimetral e interna. 
+En términos generales, el objetivo es compartir recursos y la finalidad es que todos los 
+programas, computadoras y, sobre todo, los datos sean accesibles para cualquier persona en la 
+red, sin considerar la ubicación física del recurso o del usuario. Un ejemplo claro y común es el 
+de un grupo de trabajadores de oficina que utilizan una impresora en común. Nadie en el grupo 
+realmente necesita una impresora propia; por el contrario, una impresora de red de alto 
+rendimiento es más económica, rápida y sencilla de mantener que una gran cantidad de 
+impresoras individuales. 
+ 
+Gestión de Identidad y Autenticación Centralizada 
+Esta función permite centralizar y validar las identidades de usuarios, grupos y dispositivos en 
+una infraestructura de red. Su objetivo es evitar el almacenamiento local de credenciales, unificar 
+el control de acceso y mitigar vulnerabilidades mediante un repositorio lógico único que valida 
+de forma irrefutable quién intenta acceder a los recursos. Esta manera de gestionar la identidad 
+permite que cualquier persona con un usuario y contraseña gestionados por un NOS pueda 
+acceder a cualquier computadora de la infraestructura. 
+ 
+Kerberos 
+Este protocolo cumple la función de autenticación mediante un modelo criptográfico basado 
+en un Tercero de Confianza denominado Centro de Distribución de Claves (KDC), eliminando el 
+envío de contraseñas en texto plano por la red. El proceso se ejecuta en las siguientes fases 
+secuenciales: 
+●​
+Intercambio del Servidor de Autenticación (AS): El cliente envía un mensaje inicial al 
+Servidor de Autenticación (AS) del KDC con su identidad. El AS devuelve un Ticket de 
+Concesión de Tickets (TGT) cifrado con la clave del Servidor de Concesión de Tickets (TGS). 
+●​
+Intercambio del Servidor de Concesión de Tickets (TGS): El cliente presenta el TGT 
+7   
+ 
+junto con un autenticador (que incluye una marca de tiempo cifrada) al TGS para solicitar acceso 
+a un servicio específico. 
+●​
+Intercambio del Servidor de Aplicación (AP): El TGS valida el TGT y genera un ticket 
+de servicio específico. El cliente presenta este ticket al servidor final para validar la autenticación 
+mutua sin transferir credenciales maestras. 
+ 
+LDAP 
+LDAP realiza la gestión de identidad organizando los objetos de la red en un Árbol de 
+Información de Directorio (DIT) jerárquico. El protocolo permite al NOS resolver consultas de 
+autenticación y autorización de manera centralizada asignando a cada usuario o recurso un 
+Nombre Distinguido (DN) único. Su arquitectura optimiza estructuralmente las operaciones de 
+lectura y búsqueda indexada, lo que permite validar atributos y permisos de usuario de forma 
+masiva y a alta velocidad en tecnologías como Active Directory. 
+ 
+Sistemas de Archivos Distribuidos y Compartición de Recursos 
+Esta función se encarga de abstraer el almacenamiento físico remoto y presentarlo al usuario 
+de manera local y transparente. Su objetivo es coordinar las peticiones concurrentes de lectura y 
+escritura a nivel de bloques o archivos, garantizando la consistencia de los datos, la tolerancia a 
+fallos y la aplicación estricta de Listas de Control de Acceso (ACL) centralizadas que gestionan 
+los recursos compartidos del directorio. Por ejemplo, Active Directory de Windows Server 
+almacena información sobre las cuentas de usuario, como nombres, contraseñas, números de 
+teléfono, etc. AD DS también proporciona una manera de que los usuarios autorizados de la 
+misma red accedan a esta información. 
+ 
+SMB 
+El protocolo SMB cumple esta función operando en la capa de aplicación para agilizar la 
+comunicación cliente-servidor en entornos Windows mediante el siguiente proceso operativo: 
+●​
+Negociación de Dialecto (Negotiate): El cliente y el servidor acuerdan la versión más alta 
+del protocolo y definen las capacidades criptográficas de la sesión. 
+●​
+Establecimiento de Sesión (Session Setup): El cliente transmite las credenciales de 
+seguridad (vía Kerberos o NTLM) y el servidor valida los privilegios para establecer un contexto 
+cifrado (AES-GCM). 
+●​
+Conexión de Árbol (Tree Connect): El cliente solicita el montaje lógico del recurso 
+compartido (\\servidor\archivos) y el servidor devuelve un identificador de conexión tras 
+verificar las ACL. 
+●​
+Acceso y Concurrencia (Create/Read/Write): El NOS procesa las peticiones de 
+modificación de archivos a nivel de bloque y aplica bloqueos lógicos (oplocks) para evitar 
+colisiones de datos. 
+ 
+NFS 
+NFS cumple la función de compartición de archivos en entornos UNIX/Linux permitiendo 
+que los sistemas clientes monten directorios remotos mediante el uso de Llamadas a 
+Procedimientos Remotos (RPC). Además, delega la seguridad en el cifrado y control de accesos 
+en tránsito mediante su integración obligatoria con Kerberos. 
+ 
+8   
+ 
+Administración Remota y Sincronización 
+Esta función da visibilidad y control sobre el estado del hardware, el rendimiento y la 
+configuración lógica de cada componente de la red. Permite monitorear proactivamente variables 
+críticas (como temperatura o fallos de componentes), ejecutar comandos a distancia y mantener 
+todos los servidores perfectamente sincronizados en tiempo real. 
+ 
+SNMP 
+SNMP cumple la función de telemetría interconectando una Estación de Gestión de Red 
+(NMS) centralizada con software instalado en los dispositivos. Su proceso operativo se ejecuta 
+de la siguiente forma: 
+●​
+Sondeo Activo (Polling): La NMS envía una solicitud síncrona (GetRequest) con el 
+Identificador de Objeto (OID) de la métrica requerida. 
+●​
+Procesamiento de la MIB: El agente valida las credenciales, consulta su Base de 
+Información de Gestión (MIB) local, extrae el valor y devuelve un paquete de respuesta 
+(GetResponse) a la NMS. 
+●​
+Notificación Asíncrona (Trap): Al detectarse un fallo crítico, el agente emite de forma 
+autónoma e inmediata un paquete Trap para alertar en tiempo real. 
+ 
+SSH 
+SSH cumple la función de administración remota proveyendo un canal seguro de línea de 
+comandos (CLI). El protocolo autentica la identidad del servidor y del administrador mediante 
+criptografía asimétrica (llaves RSA/ECDSA o Diffie-Hellman) y establece un canal bidireccional 
+completamente cifrado de forma simétrica. Esto garantiza el aislamiento total de los comandos 
+ejecutados y protege las credenciales de administración contra ataques de interceptación o 
+alteraciones de intermediarios (Man-in-the-Middle). De esta manera, si es necesario ejecutar 
+comandos de manera remota en algún equipo de la red, se puede establecer una sesión remota 
+con este protocolo y efectuar los cambios requeridos a través de una terminal. 
+ 
+NTP 
+Para resolver la sincronización, se utiliza NTP, un protocolo que coordina los relojes de todos 
+los servidores y clientes de la red mediante una jerarquía organizada en niveles, llamados 
+estratos. Su trabajo es asegurar, segundo a segundo, que todo el ecosistema comparta 
+exactamente la misma hora. Esto no es un capricho: es un requisito obligatorio para que sistemas 
+de seguridad como Kerberos puedan validar los accesos (evitando ataques por desfase de tiempo) 
+y para garantizar que los registros de eventos (logs) tengan total validez legal y técnica ante una 
+auditoría o un análisis forense. 
+ 
+Configuración Automática de Clientes 
+Esta función elimina la intervención manual a la hora de añadir equipos a la red mediante el 
+aprovisionamiento dinámico de parámetros de red. Su objetivo es garantizar la asignación 
+controlada de identificadores lógicos, resolver nombres de host internos y guiar a los clientes 
+hacia la localización de los servicios centrales del NOS sin riesgo de configuraciones duplicadas 
+o erróneas. 
+ 
+DHCP 
+9   
+ 
+DHCP cumple la función de asignación de direccionamiento a través del intercambio 
+secuencial de cuatro fases conocido como proceso DORA: 
+●​
+Discover (Descubrimiento): El cliente emite un paquete en difusión (broadcast) 
+localizando servidores DHCP activos en la red. 
+●​
+Offer (Oferta): Los servidores DHCP responden con un paquete que contiene una IP 
+disponible de sus listas, la máscara de subred, el gateway y los servidores DNS. 
+●​
+Request (Solicitud): El cliente acepta formalmente los parámetros mediante una nueva 
+difusión, notificando a los demás servidores que liberen sus ofertas. 
+●​
+Acknowledge (ACK): El servidor seleccionado confirma la asignación asociando la 
+dirección MAC del cliente junto con un tiempo límite de concesión (lease time). 
+ 
+DNS 
+En el entorno interno del NOS, el DNS actúa como el motor de descubrimiento de la 
+infraestructura, yendo más allá de la simple traducción de nombres de dominio. Su papel es guiar 
+a los componentes de la red utilizando registros especializados de ubicación de servicios 
+(registros SRV). Así, antes de que cualquier computadora inicie un proceso de autenticación o 
+acceda a recursos compartidos, consulta al servidor DNS mediante registros específicos. Este 
+responde resolviendo la dirección IP exacta de los controladores de dominio activos que ejecutan 
+los servicios de LDAP y Kerberos, convirtiéndose en el localizador indispensable para mantener 
+la cohesión y operatividad de todo el sistema operativo de red 
+ 
+5.​ Seguridad en Redes 
+ 
+INTRODUCCIÓN 
+Los sistemas operativos de red no solo permiten compartir recursos y administrar usuarios, sino 
+que también incorporan mecanismos de seguridad para proteger la información y las 
+comunicaciones de posibles amenazas. 
+La seguridad en redes busca garantizar la confidencialidad, integridad y disponibilidad de la 
+información que circula entre dispositivos conectados. Debido al constante intercambio de datos, 
+las redes están expuestas a diferentes amenazas que pueden comprometer la privacidad de los 
+usuarios y el funcionamiento de los servicios. 
+Para enfrentar estos riesgos, se utilizan diversas técnicas y protocolos de seguridad que permiten 
+proteger la información, autenticar a los usuarios y asegurar las comunicaciones. 
+Requisitos de seguridad 
+La seguridad en redes busca garantizar cuatro requisitos fundamentales: 
+●​ Privacidad: solo las personas autorizadas pueden acceder a la información. 
+●​ Integridad: los datos solo pueden ser modificados por usuarios autorizados. 
+●​ Disponibilidad: la información y los servicios deben estar accesibles cuando sean 
+necesarios. 
+10   
+ 
+●​ Autenticidad: permite verificar la identidad de usuarios, equipos o servicios. 
+AMENAZAS 
+Existen dos tipos principales de amenazas: 
+Los ataques pasivos tienen como objetivo obtener información sin alterar el funcionamiento del 
+sistema ni modificar los datos transmitidos. Generalmente consisten en la observación o 
+interceptación de comunicaciones. 
+Entre los principales tipos de ataques pasivos se encuentran: 
+●​ Divulgación del contenido de mensajes: el atacante intenta acceder a información 
+confidencial transmitida por correo electrónico, archivos o conversaciones. 
+●​ Análisis de tráfico: aunque los mensajes estén cifrados, el atacante puede observar quién 
+se comunica con quién, la frecuencia de las comunicaciones y el volumen de datos 
+intercambiados. 
+Estos ataques son difíciles de detectar porque no producen modificaciones visibles en el sistema. 
+Por esta razón, la principal medida de protección es la prevención mediante técnicas de cifrado. 
+Ejemplo: 
+Un atacante intercepta el tráfico de una red Wi-Fi pública para intentar obtener 
+información sobre las comunicaciones de los usuarios. 
+Ataques activos 
+Los ataques activos buscan modificar el funcionamiento normal de una red o alterar la 
+información transmitida. A diferencia de los ataques pasivos, estos intentan afectar directamente 
+los recursos y servicios del sistema. 
+Los principales tipos de ataques activos son: 
+●​ Enmascaramiento: ocurre cuando un atacante suplanta la identidad de un usuario o 
+sistema legítimo para obtener acceso no autorizado. 
+●​ Retransmisión: consiste en capturar mensajes válidos y volver a enviarlos 
+posteriormente para producir acciones no autorizadas. 
+●​ Modificación de mensajes: implica alterar, retrasar o reordenar mensajes durante la 
+transmisión para cambiar su significado o provocar efectos no deseados. 
+●​ Denegación de servicio (DoS): tiene como objetivo impedir el acceso normal a un 
+servicio o recurso, ya sea bloqueándolo o sobrecargándolo con solicitudes. 
+A diferencia de los ataques pasivos, los ataques activos suelen ser más fáciles de detectar debido 
+a que generan cambios en el funcionamiento de la red. Sin embargo, son más difíciles de 
+prevenir completamente, por lo que las medidas de seguridad se enfocan tanto en su detección 
+11   
+ 
+como en la recuperación de los servicios afectados. 
+Ejemplo: 
+Un ataque DoS que envía miles de solicitudes a un servidor para impedir que los 
+usuarios legítimos accedan al servicio. 
+Cifrado simétrico 
+El cifrado simétrico es una de las técnicas más utilizadas para proteger la privacidad de la 
+información transmitida a través de una red. Su funcionamiento se basa en el uso de una única 
+clave secreta compartida entre el emisor y el receptor. 
+Cuando se envía un mensaje, este se transforma mediante un algoritmo de cifrado en un texto 
+ilegible para personas no autorizadas. Posteriormente, el receptor utiliza la misma clave para 
+descifrar el mensaje y recuperar la información original. 
+Para que este método sea seguro, es necesario utilizar algoritmos de cifrado robustos y mantener 
+la clave secreta protegida. Si un atacante obtiene la clave, podrá acceder a toda la información 
+cifrada. 
+Actualmente, algoritmos como AES son ampliamente utilizados para proteger comunicaciones, 
+archivos y servicios de red. 
+Funciones hash y autenticación de mensajes 
+Además de proteger la privacidad de la información, es importante garantizar que los mensajes 
+no hayan sido modificados durante su transmisión. Este proceso se conoce como autenticación 
+de mensajes. 
+Una de las herramientas más utilizadas para este fin son las funciones hash. Una función hash 
+transforma un mensaje de cualquier tamaño en una cadena de longitud fija denominada valor 
+hash o resumen digital. 
+La principal característica de una función hash es que cualquier modificación, incluso mínima, 
+en el mensaje original produce un valor hash completamente diferente. Por ello, las funciones 
+hash permiten verificar la integridad de los datos y detectar alteraciones no autorizadas. 
+Las funciones hash son ampliamente utilizadas en sistemas de autenticación, firmas digitales y 
+protocolos de seguridad empleados en Internet. 
+Ejemplo: 
+Si se modifica una sola letra de un documento, el valor hash cambia completamente, 
+permitiendo detectar la alteración 
+Cifrado de clave pública 
+12   
+ 
+El cifrado de clave pública es un método de seguridad que utiliza dos claves diferentes: una clave 
+pública y una clave privada. 
+La clave pública puede compartirse libremente con cualquier persona, mientras que la clave 
+privada debe mantenerse en secreto por su propietario. Cuando alguien desea enviar información 
+segura a un usuario, utiliza la clave pública de ese usuario para cifrar el mensaje. Posteriormente, 
+solo la clave privada correspondiente puede descifrarlo. 
+Este sistema resuelve uno de los principales problemas del cifrado simétrico: la distribución 
+segura de las claves. Además, constituye la base de numerosos mecanismos de seguridad 
+utilizados en Internet, como las firmas digitales, los certificados electrónicos y los protocolos 
+HTTPS. 
+Aunque el cifrado de clave pública suele ser más lento que el cifrado simétrico, ofrece un mayor 
+nivel de seguridad para el intercambio de claves y la autenticación de usuarios. 
+Firma digital 
+Las firmas digitales permiten verificar la identidad del remitente de un mensaje y garantizar que 
+su contenido no ha sido modificado durante la transmisión. 
+Su funcionamiento combina técnicas de cifrado de clave pública y funciones hash. El emisor 
+genera una firma utilizando su clave privada, mientras que el receptor puede verificarla mediante 
+la clave pública correspondiente. 
+Las firmas digitales son ampliamente utilizadas en documentos electrónicos, transacciones en 
+línea y sistemas de autenticación, ya que proporcionan autenticidad e integridad a la información 
+transmitida. 
+Ejemplo: 
+Firma electrónica de contratos o documentos gubernamentales. 
+TLS y HTTPS 
+TLS (Transport Layer Security) es un protocolo de seguridad diseñado para proteger las 
+comunicaciones a través de una red. Su principal función es garantizar la confidencialidad, 
+integridad y autenticidad de los datos intercambiados entre dos sistemas. 
+Una de sus aplicaciones más comunes es HTTPS (HyperText Transfer Protocol Secure), 
+utilizado para proteger la navegación web. Cuando un usuario accede a un sitio web mediante 
+HTTPS, TLS cifra la información transmitida entre el navegador y el servidor, impidiendo que 
+terceros puedan leer o modificar los datos durante la comunicación. 
+Además del cifrado, TLS utiliza certificados digitales para verificar la identidad de los servidores 
+y reducir el riesgo de ataques de suplantación. Gracias a estas características, TLS y HTTPS son 
+13   
+ 
+fundamentales para la seguridad de servicios como páginas web, plataformas de comercio 
+electrónico, sistemas bancarios y aplicaciones en línea. 
+Ejemplo: 
+Cuando un usuario accede a una página bancaria y observa el candado en el 
+navegador, la comunicación está protegida mediante HTTPS y TLS. 
+Ventajas y desventajas de la seguridad en redes 
+Ventajas 
+●​ Protege la confidencialidad de la información transmitida. 
+●​ Permite verificar la identidad de usuarios y sistemas. 
+●​ Ayuda a prevenir accesos no autorizados. 
+●​ Reduce el riesgo de pérdida, modificación o robo de datos. 
+●​ Aumenta la confianza en servicios digitales como la banca electrónica y el comercio en 
+línea. 
+Desventajas 
+●​ La implementación de mecanismos de seguridad puede aumentar los costos de 
+infraestructura y mantenimiento. 
+●​ Algunos procesos de cifrado y autenticación pueden afectar el rendimiento de los 
+sistemas. 
+●​ Requiere una correcta administración de claves, contraseñas y certificados. 
+●​ Ningún sistema es completamente seguro, por lo que siempre existe la posibilidad de 
+nuevas vulnerabilidades o ataques. 
+Seguridad perimetral 
+La seguridad perimetral consiste en el conjunto de medidas y mecanismos utilizados para 
+proteger una red frente a accesos no autorizados provenientes del exterior. Su objetivo es 
+controlar el tráfico que entra y sale de la red, reduciendo el riesgo de ataques y accesos 
+indebidos. 
+Uno de los elementos más utilizados en la seguridad perimetral es el firewall. Un firewall actúa 
+como una barrera de protección que analiza el tráfico de red y permite o bloquea conexiones 
+según reglas previamente establecidas. 
+Otro componente importante es la DMZ (Zona Desmilitarizada), una red intermedia donde se 
+ubican servicios que deben ser accesibles desde Internet, como servidores web o de correo 
+electrónico. De esta forma, si uno de estos servicios es comprometido, la red interna permanece 
+mejor protegida. 
+La seguridad perimetral constituye una primera línea de defensa para las organizaciones y 
+14   
+ 
+complementa otros mecanismos de protección, como el cifrado, la autenticación y las firmas 
+digitales. 
+​
+Los principales mecanismos utilizados en la seguridad perimetral son: 
+​
+Firewalls: Actúan como filtros en la frontera de la red, permitiendo o denegando el 
+tráfico según reglas predefinidas. Los firewalls de nueva generación incorporan funciones 
+avanzadas como inspección profunda de paquetes y prevención de intrusiones. 
+​
+IDS/IPS (Sistemas de Detección y Prevención de Intrusiones): Los IDS monitorean el 
+tráfico de red en busca de actividades sospechosas y generan alertas. Los IPS, además de 
+detectar amenazas, pueden bloquear automáticamente el tráfico malicioso. 
+​
+DMZ (Zona Desmilitarizada): Es una subred ubicada entre la red interna e Internet 
+donde se alojan servicios públicos, como servidores web o de correo electrónico. Su 
+objetivo es reducir el riesgo de que un ataque externo afecte directamente a la red interna. 
+​
+VPN (Red Privada Virtual): Permite establecer conexiones seguras y cifradas a través 
+de Internet, facilitando el acceso remoto a los recursos de la organización. 
+​
+Routers fronterizos: Son dispositivos ubicados en el límite de la red que dirigen el 
+tráfico entre la red interna y las redes externas, pudiendo aplicar reglas básicas de filtrado 
+y control de acceso. 
+Conclusión 
+La seguridad en redes es fundamental para proteger la información y los servicios que circulan 
+a través de los sistemas operativos de red. Mediante mecanismos como el cifrado, las funciones 
+hash, las firmas digitales, los protocolos TLS/HTTPS y las medidas de seguridad perimetral, es 
+posible reducir los riesgos asociados a amenazas y ataques, garantizando comunicaciones y 
+sistemas más seguros y confiables. La combinación de estas herramientas permite preservar la 
+confidencialidad, integridad, disponibilidad y autenticidad de la información. 
+ 
+​
+ 
+ 
+ 
+ 
+6.​ Aplicaciones en la Vida Real 
+(MATI) 
+1.​ Aplicaciones en empresas: 
+ 
+15   
+ 
+Las empresas modernas dependen críticamente de los sistemas  
+operativos de red para sostener sus operaciones diarias.  
+ 
+Desde la pequeña empresa familiar con cinco empleados hasta la  
+corporación multinacional con decenas de miles de trabajadores  
+distribuidos globalmente, los NOS proporcionan la infraestructura  
+necesaria para la comunicación, la colaboración y la gestión  
+eficiente de la información empresarial.   
+ 
+ 
+1.1 Gestión de usuarios: 
+En el entorno empresarial, la gestión de usuarios es una tarea crítica que involucra la 
+creación, modificación y eliminación de cuentas, la asignación de permisos y roles, la 
+implementación de políticas de contraseñas y el monitoreo de la actividad en la red.  
+ 
+Windows Server con Active Directory es la solución más utilizada, organizando los 
+recursos de la red en una estructura jerárquica de dominios, unidades organizativas y 
+objetos que permite gestionar miles de cuentas de manera eficiente. 
+   
+ 
+ 
+Un administrador puede crear políticas de grupo que obliguen a todos los usuarios del 
+departamento de contabilidad a cambiar su contraseña cada 90 días, que bloqueen el 
+acceso a sitios web no autorizados en las computadoras de producción, o que instalen 
+automáticamente actualizaciones de software en toda la empresa durante la noche.  
+16   
+ 
+ 
+1.2 Compartición de Archivos y Recursos: 
+La compartición de archivos es la función más visible de un NOS en el entorno 
+empresarial. Los empleados necesitan acceder a documentos compartidos, plantillas, 
+bases de datos y otros archivos desde cualquier computadora de la red.  
+ 
+En redes mixtas donde coexisten equipos Windows y Linux,  
+Samba implementa el protocolo SMB/CIFS, permitiendo que servidores Linux 
+compartan archivos e impresoras con clientes Windows de manera completamente 
+transparente.  
+ 
+ 
+ 
+La configuración de recursos compartidos en Samba se realiza a través del archivo 
+smb.conf, donde se definen los directorios a compartir, los permisos de acceso y las 
+opciones de seguridad.  
+ 
+Los usuarios de Windows pueden acceder a estos recursos como si fueran carpetas 
+compartidas de otro equipo Windows, mapeándolas como unidades de red para un acceso 
+aún más conveniente.  
+ 
+1.3 Correo Electrónico y Comunicaciones: 
+El correo electrónico corporativo sigue siendo una herramienta de comunicación 
+fundamental.  
+ 
+Microsoft Exchange Server ofrece correo, calendarios compartidos, contactos y gestión 
+de tareas integrados con Active Directory.  
+17   
+ 
+ 
+Además, con el auge del trabajo remoto, las redes privadas virtuales (VPN) se volvieron 
+esenciales, por ejemplo OpenVPN y WireGuard son las soluciones más populares en 
+servidores Linux, ya que crean túneles cifrados que permiten a los empleados conectarse 
+de manera segura a la red corporativa desde cualquier ubicación.  
+ 
+2.​ Aplicaciones en el Sector Bancario: 
+El sector bancario y financiero representa uno de los entornos más exigentes para los 
+sistemas operativos de red, ya que un banco moderno procesa millones de transacciones 
+diarias:  
+transferencias electrónicas, pagos con tarjeta, operaciones en cajeros automáticos, 
+transacciones bursátiles y operaciones de banca en línea.  
+ 
+2.1 Alta Disponibilidad: 
+Para tener alta disponibilidad se utiliza un estándar llamado cinco nueves (99,999%) que 
+es una métrica de disponibilidad informática que garantiza que un sistema o servicio 
+bancario funcione de manera continua. 
+ 
+Para alcanzar estos niveles, los NOS bancarios implementan múltiples capas de 
+redundancia: fuentes de poder redundantes, discos en RAID, tarjetas de red múltiples, y 
+servidores en clúster con failover automático.  
+ 
+2.2 Seguridad y Cumplimiento Normativo  
+La seguridad bancaria es un requisito legal, no solo una buena práctica. PCI-DSS exige 
+firewalls, protección de datos almacenados, cifrado de transmisiones y pruebas de 
+seguridad regulares.  
+ 
+Los sistemas de auditoría registran cada acción realizada en los servidores. El demonio 
+auditd de Linux captura eventos como inicios de sesión, accesos a archivos sensibles, 
+cambios de configuración y ejecución de comandos privilegiados.  
+ 
+18   
+ 
+Estos registros se almacenan en servidores de log centralizados y se conservan durante 
+años para cumplir con los requisitos regulatorios y facilitar investigaciones forenses en 
+caso de incidentes de seguridad.  
+ 
+2.3 Procesamiento de Transacciones  
+Las transacciones bancarias requieren garantías ACID: 
+ 
+ 
+ 
+Atomicidad (se completa totalmente o no se ejecuta),  
+Consistencia (la base de datos pasa de un estado válido a otro), Aislamiento (las 
+transacciones concurrentes no interfieren entre sí) y Durabilidad (una vez confirmada, la 
+transacción persiste ante fallos). 
+ 
+Los NOS bancarios implementan estas garantías a nivel de infraestructura mediante 
+journaling en el sistema de archivos, mecanismos ACID en las bases de datos, y 
+replicación sincrónica entre centros de datos geográficamente separados.  
+ 
+3.​ Aplicaciones en Educación  
+En las instituciones educativas se utilizan mucho, ya que dependen de los NOS para 
+administrar laboratorios de cómputo, plataformas e-learning, bibliotecas digitales y los 
+campus virtuales que conectan miles de dispositivos simultáneamente.  
+ 
+3.1 Infraestructura de Campus: 
+En el servidor central de la universidad, generalmente basado en Ubuntu Server, ejecuta 
+varios servicios críticos. 
+ 
+Lo que se hace es utilizar un servidor DHCP que asigna automáticamente direcciones IP 
+a cada dispositivo que se conecta, mientras que un servidor DNS (BIND9) traduce 
+nombres internos como moodle.universidad.edu o biblioteca.universidad.edu a sus 
+direcciones IP, permitiendo el acceso por nombre en lugar de direcciones numéricas. 
+ 
+3.1 Infraestructura de Campus  
+El servidor central de la universidad, generalmente basado en Ubuntu Server, ejecuta 
+varios servicios críticos: 
+ 
+Utiliza un servidor DHCP que asigna automáticamente direcciones IP a cada dispositivo 
+que se conecta, mientras que un servidor DNS traduce nombres internos como 
+moodle.universidad.edu o biblioteca.universidad.edu a sus direcciones IP, permitiendo el 
+acceso por nombre en lugar de direcciones numéricas. 
+ 
+3.2 Plataformas de Aprendizaje 
+Los sistemas de gestión de aprendizaje (LMS) como Moodle, son aplicaciones web que 
+se ejecutan sobre servidores Linux con Apache o Nginx como servidor web, y la 
+autenticación de los usuarios se integra con el directorio de la institución mediante LDAP 
+19   
+ 
+(Protocolo Ligero de Acceso a Directorios), por lo que los estudiantes y profesores usan 
+las mismas credenciales para el LMS, el correo institucional, el Wi-Fi del campus y los 
+laboratorios, a esto se lo llama inicio de sesión único (Single Sign-On). 
+ 
+3.3 Laboratorios de Cómputo  
+Los laboratorios presentan el desafío de mantener decenas de equipos actualizados, 
+uniformes y protegidos. Para eso existen herramientas de automatización como Ansible, 
+que permiten ejecutar configuraciones en todas las máquinas simultáneamente. 
+ 
+Por ejemplo, un administrador puede instalar un compilador o aplicar una actualización 
+de seguridad en cincuenta equipos con un solo comando. 
+ 
+4.​ Centros de Datos y Servicios en la Nube  
+Los centros de datos son las instalaciones físicas donde se concentra la mayor cantidad de 
+infraestructura de servidores, almacenamiento y redes.  
+ 
+Aquí están los sistemas que sostienen internet, las aplicaciones empresariales, los 
+servicios de streaming y prácticamente cualquier servicio digital que usamos a diario.  
+ 
+Los centros de datos modernos pueden contener desde cientos hasta cientos de miles de 
+servidores organizados en racks (armazón metálico diseñado para organizar, almacenar y 
+proteger equipos electrónicos), con control de temperatura, alimentación ininterrumpida 
+(UPS) y generadores de respaldo. 
+ 
+ 
+ 
+ 
+4.1 Virtualización  
+La virtualización permitió la revolución de los centros de datos modernos, ya que antes 
+cada servicio requería su propio servidor físico dedicado, con un uso ineficiente de los 
+recursos.  
+ 
+Ahora un solo servidor físico puede ejecutar múltiples sistemas operativos de red 
+simultáneamente, por ejemplo, podes tener un Ubuntu Server virtual haciendo de servidor 
+DHCP/DNS, otro virtual con Samba para archivos, y otro con Apache para la web 
+interna, todos corriendo sobre el mismo hardware.  
+ 
+4.2 Contenedores y Orquestación 
+Los contenedores representan la evolución posterior a la virtualización, ya que una 
+máquina virtual incluye un sistema operativo completo y un contenedor solo comparte el 
+kernel del sistema anfitrión, empaqueta la aplicación y sus dependencias, se inicia en 
+segundos y consume mucha menos memoria.  
+ 
+20   
+ 
+Cada servicio de red (DNS, DHCP, Samba, Apache) puede correr en su propio 
+contenedor aislado y con plataformas como Kubernetes, se encargan de distribuirlos entre 
+servidores, reiniciarlos si fallan y escalarlos si la demanda crece.  
+ 
+4.3 Modelos de Servicio en la Nube: 
+Detrás de cada servicio en la nube hay una compleja infraestructura de sistemas 
+operativos de red: servidores físicos ejecutando hipervisores, redes virtuales (VPC) que 
+aíslan a los clientes, balanceadores de carga que distribuyen el tráfico y sistemas de 
+almacenamiento distribuido. 
+ 
+La nube es la forma moderna en que se consume un sistema operativo de red. Antes, 
+todas las empresas compraban servidores e instalaban su propio NOS, y hoy la mayoría 
+contrata un servicio en la nube donde el NOS ya viene preconfigurado o directamente lo 
+gestiona el proveedor.  
+ 
+Por ejemplo AWS opera millones de instancias de Linux actuando como NOS en sus 
+datacenters.
+ 
+21   
+ 
+ 
+ 
+ 
+7.​ Conclusión 
+A lo largo de este documento hemos explorado cómo los sistemas operativos de red han 
+dejado de ser simples gestores de archivos compartidos para convertirse en plataformas 
+sofisticadas que sostienen toda la economía digital moderna.  
+ 
+El futuro de los NOS apunta hacia redes más inteligentes y autónomas. Las redes 
+definidas por software (SDN) centralizarán el control en controladores programables. La 
+computación en el borde acercará el procesamiento a los dispositivos finales.  
+ 
+La inteligencia artificial automatizará la detección de anomalías y la optimización del 
+rendimiento.  
+ 
+El modelo Zero Trust redefinirá la seguridad y las redes 5G habilitarán aplicaciones que 
+hoy parecen ciencia ficción.  
+ 
+Comprender los sistemas operativos de red no es solo un ejercicio académico: es una 
+competencia esencial para cualquier profesional de la tecnología en el siglo XXI.  
+ 
+Las redes son invisibles para el usuario final, pero sin ellas, el mundo digital tal como lo 
+conocemos simplemente dejaría de existir.  
+ 
+Bibliografía: 
+ 
+Aplicaciones en Empresas 
+●​ Academia.edu. (2018). Introducción a los sistemas operativos en red. Recuperado 
+de 
+https://www.academia.edu/9568209/Introducci%C3%B3n_a_los_sistemas_operat
+ivos_en_red 
+●​ Red Hat. (s.f.). ¿Qué es la alta disponibilidad? Recuperado de 
+https://www.redhat.com/es/topics/linux/what-is-high-availability  
+●​ ActiveDirectoryPro. (s.f.). What is Active Directory and How Does It Work? 
+Recuperado de https://activedirectorypro.com/what-is-active-directory 
+●​ Labsmac. (s.f.). Introducción: ¿qué es Samba y algo de SMB/CIFS? Recuperado 
+de https://www.labsmac.es/1-introduccion-que-es-samba-y-algo-de-smb-cifs 
+●​ Universitat Oberta de Catalunya. (s.f.). Redes de computadores [PDF]. Alojado 
+por la Universidad de León. Recuperado de 
+http://paloalto.unileon.es/cn/notes/LibroRedesUOC.pdf 
+Aplicaciones en el Sector Bancario 
+22   
+ 
+●​ Elastic Security Labs. (s.f.). Linux Detection Engineering with Auditd. 
+Recuperado de 
+https://www.elastic.co/es/security-labs/linux-detection-engineering-with-auditd 
+Aplicaciones en Educación 
+●​ Red Hat. (s.f.). Tutorial de aprendizaje de Ansible. Recuperado de 
+https://www.redhat.com/es/topics/automation/learning-ansible-tutorial 
+●​ Moodle. (s.f.). Acerca de Moodle. Documentación oficial. Recuperado de 
+https://docs.moodle.org/all/es/Acerca_de_Moodle 
+Centros de Datos y Servicios en la Nube 
+●​ Red Hat. (s.f.). ¿Qué es KVM? Recuperado de 
+https://www.redhat.com/es/topics/virtualization/what-is-KVM 
+●​ Mell, P. y Grance, T. (2011). The NIST Definition of Cloud Computing (SP 
+800-145) [PDF]. National Institute of Standards and Technology. Recuperado de 
+https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication500-292.pdf  
+●​ Microsoft. (2025). Shared Responsibility in the Cloud. Microsoft Learn. 
+Recuperado de 
+https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibilit
+y 
+●​ Amazon Web Services. (s.f.). Types of Cloud Computing. Recuperado de 
+https://aws.amazon.com/types-of-cloud-computing/ 
+23   
